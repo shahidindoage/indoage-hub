@@ -113,7 +113,7 @@ export default function CreativeShowcase() {
               <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60 z-10 pointer-events-none" />
 
               <img
-                src="/src/assets/images/performance_creative_studio_1779444733715.png"
+                src="performance_creative_studio_1779444733715.png"
                 alt="IndoAge Performance Creative Studio Mockup"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 select-none"
                 referrerPolicy="no-referrer"
