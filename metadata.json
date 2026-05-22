@@ -1,0 +1,6 @@
+{
+  "name": "IndoAge Hub",
+  "description": "An ultra-premium, interactive dark-themed homepage for IndoAge Hub, a cutting-edge digital advertising and creative agency specializing in narrative-driven marketing, SEO, affiliate marketing, and brand scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
